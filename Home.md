@@ -1,6 +1,6 @@
 # Welcome to the HUMAN wiki!
 
-Don't forget to sing our [hymn](https://youtu.be/azAEHCQgcUI?t=20) before accessing the following material.
+Don't forget to sing our <a href="https://youtu.be/azAEHCQgcUI?t=20" target="_blank">hymn</a> before accessing the following material.
 
 ## Index
 1. Jobs
