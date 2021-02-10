@@ -1,26 +1,32 @@
-What is it?
+# The Reputation Agent
 
-The reputation agent is a software programme responsible for launching requests for labelling onto the blockchain. Before launching work, the reputation agent must ensure the data is safe, properly formed, packaged, and specified to the requirements of that chain. This includes formatting an image to the correct size, as well as ensuring it is the right way up; in the case that it is not, the image is pinged back to the agent, which runs ML on it to learn from the mistake. The reputation agent will have to conform to the standards of each chain; for example, on hCaptcha, the reputation agents must ensure they do not serve any image more than once. 
+## What is it?
 
-The reputation agent must put their name behind the data before it goes to the blockchain, as well as a stake of HMT which, if they have not sufficiently done their job, will be lost.
+The reputation agent is responsible for launching labeling requests on different blockchains. Before the job launch, the reputation agent must testify for the safety of the data: whether it's properly formatted to and suitable for the requirements of that chain (think cropping an image to the correct size, or validating its orientation).
 
-Each application may have different requirements for stake, and different rules for the violation of terms. For example, with Intuition Machine’s hCaptcha, all staked tokens are sold and given to the injured party. 
+If the job fails, the image is returned to the agent, which learns from the mistake by the power of ML.
 
-It is worth noting that a job launcher does not have to use a reputation agent. The alternative would be either: to watch the blockchain themselves and sign the image off as safe. Or, because the Protocol is decentralized, they could run a reputation agent themselves. For example, Joe could set up his own reputation agent to compete with either a human in the loop system like Scale API, or a ML system like Google Vision. He could run ‘off the shelf’ ML tools to automatically fill data-labelling jobs; and for the tasks which cannot be answered, he can launch a large HUMAN Protocol job. He can run ML on the answers sent by the HUMAN Protocol to improve his own ML algorithms. 
+The reputation agent will have to conform to the standards of each chain; for example, on hCaptcha, the reputation agents must not serve any image more than once. 
 
-How does it work?
+If the reputation agent did not meet the highest expectations after performing the job, a stake of HMT which was previously vouched will be forever lost.
+
+Each application will develop its own staking regulations so that different penalties for the violation of terms will be enforced. For example, with Intuition Machine’s hCaptcha, all staked tokens will be auctioned and assigned to the injured party. 
+
+It is worth noting that a job launcher does not have to use a reputation agent. The alternative would be either to watch the blockchain themselves and sign off the image as safe, or, since the Protocol is decentralized, they could run a reputation agent themselves. For example, Joe could set up his own reputation agent to compete with either a human in the loop system like Scale API, or an ML system like Google Vision. He could run ‘off the shelf’ ML tools to automatically complete data-labeling jobs. For any tasks which cannot be fulfilled, he can launch a large HUMAN Protocol job. He could run the very same ML tools on top of the answers sent by the HUMAN Protocol in order to improve his own algorithms. 
+
+## How does it work?
 
 A reputation agent could be a normal Ruby on Rails or Django server that people create traditional accounts with, load a credit card into, and then connect to a chain such as Scale.
 
 A reputation agent must be able to register with a reputation oracle, which is done through a staking process. The reputation agent will only accept jobs that have paid the necessary fees, either through card/fiat or blockchain.
 
-The reputation agent is capable of receiving user registration, which, once complete, entails the ability for users to launch jobs. The agent actively creates the account for the user within the HUMAN Network, to which the agent provides the user’s payment details and the actions they perform within the platform. Providing these payment details is essential for ensuring that, if the user is found guilty of abusing the network, the agent knows which card to ping.
+The reputation agent is capable of receiving user registration, which, once complete, entails the ability for users to launch jobs. The agent actively creates the account for the user within the HUMAN Network, to which the agent provides the user’s payment details and the actions they perform within the platform. Providing these payment details is essential for the agent to know which card to ping should the user be found guilty of abusing the network.
 
-The reputation agent can receive requests through JSON format interface.
+The reputation agent can receive requests through the JSON format interface.
 
-The reputation agent is built with ML capabilities. This operates in two distinct ways. Firstly, it allows reputation agents to complete some of the labelling work requests it receives automatically (for the images it cannot label, the reputation agent can form a blockchain job on, for example, hCaptcha or CVAT to have those requests filled). Secondly, machine learning allows the reputation agent to detect policy-violating content quickly.
+The reputation agent is built with ML capabilities. This brings in two distinct benefits. First, it allows reputation agents to complete automatically some of the labeling work requests. For images they cannot label, the reputation agent can launch a blockchain job, for example, using hCaptcha or CVAT. Second, machine learning allows the reputation agent to swiftly detect policy-violating content.
 
-What is ‘safe’?
+## What is ‘safe’?
 
-The reputation agent must ensure the data going onto the blockchain is safe for labelling. This means that the websites it feeds the data to have approved the type of image. For example, the reputation agent is responsible for making sure that no pornoraphic material reaches exchanges which have not previously approved this kind of image. 
+The reputation agent must ensure that data loaded on the blockchain is safe for labeling, safety having been defined to a large extent by the websites where the data will be processing. For example, the reputation agent is responsible for making sure that nudity will not reach exchanges that have not previously approved that category of content. 
 
