@@ -46,10 +46,7 @@ Don't forget to sing our [hymn](https://youtu.be/azAEHCQgcUI?t=20) before access
     - Email
     - ...
 
-#### c. Reputation Agent
-- What ("What is it?" from your doc)
-- How ("How does it work?")
-- Which (😄)
+#### [c. Reputation Agent](https://github.com/humanprotocol/wiki/wiki/Reputation-Agent)
 
 #### d. Payment Agent
 - What
