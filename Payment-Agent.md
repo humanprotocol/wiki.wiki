@@ -18,5 +18,5 @@ Ideally, the same payout process of the current ETH-PayPal agent should be exten
 
 ## Plot twist
 
-When porting bulk transactions to mainnets, quite an interesting user story might develop. Reservation of HMT on every supported chain needs to become instant so that a payment agent would not fund users via PayPal, but could serve as an FTX derivatives exchange. Such a system would allow users to move job load from ETH to the chain of their choice.
+When porting bulk transactions to mainnets, quite an interesting user story might develop. Reservation of HMT on every supported chain needs to become instant, so as to improve the funding interaction. However, payouts will not be issued over PayPal, but the payment agent will serve as an FTX derivatives exchange, allowing users to move job load from ETH to the chain of their choice.
 
