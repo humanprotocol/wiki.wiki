@@ -10,7 +10,7 @@ To achieve this, the payment agent has a standardized method of evaluating work.
 
 Currently, there is only one payment agent, which pays Ethereum workers over PayPal. 
 
-Whilst we are looking to integrate other sidechains in the HUMAN Network (think Moonbeam, Skale, etc.), we will continue to make fair use of the PayPal system.
+Whilst we are looking to integrate other sidechains (think Moonbeam, Skale, etc.) in the HUMAN Network, we will continue to make fair use of the PayPal system.
 
 ## Looking ahead
 
