@@ -48,8 +48,4 @@ Don't forget to sing our [hymn](https://youtu.be/azAEHCQgcUI?t=20) before access
 
 #### [c. Reputation Agent](https://github.com/humanprotocol/wiki/wiki/Reputation-Agent)
 
-#### d. Payment Agent
-- What
-- How
-- Which
-
+#### [d. Payment Agent](https://github.com/humanprotocol/wiki/wiki/Payment-Agent)
