@@ -4,7 +4,7 @@
 
 The payment agent is the entity that circulates credit into and out of each blockchain.
 
-To achieve this, the payment agent has a standardized method of evaluating work. It does this by acknowledging points of strength on the HUMAN Network and then convert the merit into cash.
+To achieve this, the payment agent has a standardized method of evaluating work. It does this by acknowledging points of strength on the HUMAN Network and then converts the merit into cash.
 
 ## How does it work?
 
