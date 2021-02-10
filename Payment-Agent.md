@@ -1,18 +1,18 @@
-The Payment Agent
+# The Payment Agent
 
-What is it?
+## What is it?
 
-The payment agent is the entity that moves value into and out of each blockchain. 
+The payment agent is the entity that circulates credit into and out of each blockchain.
 
-How does it work?
+## How does it work?
 
-Currently, we have only one payment agent, which makes transfers from the Ethereum testnet to workers over PayPal. In theory, the same staking process undertaken by the current ETH-PayPal agent could be used for any coin as a way of using HMT in a multichain environment. 
+Currently, there is only one payment agent, which pays Ethereum workers over PayPal. Ideally, the same payout process of the current ETH-PayPal agent should be extended for many chains as a way of leveraging HMT as a compensation instrument.
 
-To do this, the payment agent must have a uniform way of recognising and evaluating work. It does this by recognising points of work on the HUMAN Network, and transferring them into a different blockchain’s assets. 
+To do this, the payment agent must have a standardized method of evaluating work. It does this by acknowledging points of intensity on the HUMAN Network and then convert them to a different coin.
 
-Looking ahead
+Whilst we are looking to integrate other sidechains in the HUMAN Network (think Moonbeam, Skale, etc.), we will continue to make fair use of the PayPal system.
 
-With the sidechains we are looking to integrate into the HUMAN Network, we will continue to utilise the PayPal system. We could have, for example, a Moonbeam-PayPal payment agent, or a Skale-PayPal payment agent. 
+## Looking ahead
 
-When we start to move transaction bulk to mainchains, it is a different story. If Polkadot, Solana, or Algorand gave us 100 dollars worth of HMT, we would reserve that in a wallet, and then give the equivalent amount of HMT on the Polkadot, Solana, or Algorand chain accordingly. Then, a payment agent would not be PayPal related, but could be a crypto derivatives exchange, such as FTX. Such a system would allow users to move job load from ETH to whichever chain they want to use; if they chose, for example, Solana, they could move job load to Solana, checkout with FTX, using the Solana coin, and then have Solana transmute the coin into another chain, if desired.
+When porting bulk transactions to mainnets, quite an interesting user story might develop. Reservation of HMT on every supported chain needs to become instant so that a payment agent would not fund users via PayPal, but could serve as an FTX derivatives exchange. Such a system would allow users to move job load from ETH to the chain of their choice.
 
