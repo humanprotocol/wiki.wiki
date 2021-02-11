@@ -1,3 +1,7 @@
-Data labelling is when a human or machine applies a label to an image, or discerns certain characters or objects in a given image, text, or other form of content. It is undertaken by people who enter a website running a data-labelling interface, such as hCaptcha, and by others who make a living out of it as a form of work. 
+Data labelling consists of a human or machine applying a label to an image or discerning certain characters or objects apart from others in a given content format (like image, or text).
 
-HUMAN Protocol supports multiple interfaces and APIs for data labelling. Currently, you can use CVAT, Inception, and hCaptcha with the HUMAN Protocol. We have made it easy to integrate your own tools to the HUMAN infrastructure. (ILB/ILAS))
+Fun fact: it can be used to make a living out of it, by people who enter a website running a data-labelling interface, such as hCaptcha, and performing the labelling job. 
+
+The HUMAN Protocol supports multiple interfaces and APIs for data labelling. Currently, CVAT, Inception, and hCaptcha are available with the HUMAN Protocol.
+
+Onboarding your own labelling device on the infrastructure is a guaranteed frictionless experience. (ILB/ILAS)
