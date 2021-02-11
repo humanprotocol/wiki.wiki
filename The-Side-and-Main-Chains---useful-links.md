@@ -7,7 +7,7 @@ Moonbeam          [GitHub Repository](https://github.com/PureStake/moonbeam)
 Skale             [GitHub Repository](https://github.com/skalenetwork/skale-network)      
 
 
-**Mainchain        **
+**Mainchain**
 
 Solana       [GitHub Repository](https://github.com/solana-labs/solana)  
 
