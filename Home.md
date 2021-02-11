@@ -11,8 +11,7 @@ Don't forget to sing our [hymn](https://youtu.be/azAEHCQgcUI?t=20) before access
 
 #### a. [Introduction to the types of data labelling](https://github.com/humanprotocol/wiki/wiki/Introduction-to-the-types-of-data-labelling)
 
-#### b. Picks
-* describe by what standard should the user select the right job type for his needs
+#### b. [Choosing the interface](https://github.com/humanprotocol/wiki/wiki/Choosing-the-Interface)
 
 ### 2. Chains
 #### a. [The Multichain Strategy](https://github.com/humanprotocol/wiki/wiki/The-Multichain-Strategy)
