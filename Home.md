@@ -9,13 +9,9 @@ Don't forget to sing our [hymn](https://youtu.be/azAEHCQgcUI?t=20) before access
 
 ### 1. Jobs
 
-#### a. Intro
-* describe what data labeling is
+#### a. [Introduction-to-the-types-of-data-labelling](https://github.com/humanprotocol/wiki/wiki/Introduction-to-the-types-of-data-labelling)
 
-#### b. Types
-* describe different job types available for labeling (CVAT, Inception, hCaptcha (ILB/ILAS))
-
-#### c. Picks
+#### b. Picks
 * describe by what standard should the user select the right job type for his needs
 
 ### 2. Chains
