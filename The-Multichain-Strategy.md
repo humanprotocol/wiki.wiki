@@ -1,5 +1,13 @@
-**Starting with sidechains**
+**Let there rink be**
 
-We currently use the Ethereum testnet (Rinkeby) as a sidechain. We are going to do a sidechain bakeoff to encourage sidechain technologies - such as Moonbeam and Skale - to build on our technology. In this process, we will assess which sidechains offer the best solution for our users, taking into account throughput capacity, cost, features, and more. 
+The Ethereum Rinkeby Testnet is the only sidechain we currently use.
 
-We are not looking for a winner takes all. In our experience with cloud software, different clouds are best for running different ML software; a ‘multi cloud’ strategy offers flexibility, meritocracy, and the user a solution most fitting to their needs. We believe that, in a maturing step for blockchains, the same holds true for a multichain strategy.
+**Let there chains be**
+
+In order to encourage sidechain technologies - such as Moonbeam and Skale - to build on our technology, we are going to do a sidechain bakeoff 🥳 🎈.
+
+Taking into account throughput capacity, cost, features, and other metrics, there will be an evaluation process designed to find out which sidechains offer the best solution for our users.
+
+**Let there light be**
+
+Similar to how a `multi-cloud` strategy is more advantageous in terms of flexibility, meritocracy, and customizability than a 'winner-takes-all' cloud provider strategy, we believe that, at the time of maturing step for blockchains, the same will hold true for a `multi-chain` strategy. Our view of this strategy reflects the knowledge gathered from our experience with cloud software, where it seemed obvious that different cloud providers are best for running different ML software, thus summing up to **_Winners take it all, and there's no loser to fall_**.
