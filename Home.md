@@ -9,7 +9,7 @@ Don't forget to sing our [hymn](https://youtu.be/azAEHCQgcUI?t=20) before access
 
 ### 1. Jobs
 
-#### a. [Introduction-to-the-types-of-data-labelling](https://github.com/humanprotocol/wiki/wiki/Introduction-to-the-types-of-data-labelling)
+#### a. [Introduction to the types of data labelling](https://github.com/humanprotocol/wiki/wiki/Introduction-to-the-types-of-data-labelling)
 
 #### b. Picks
 * describe by what standard should the user select the right job type for his needs
