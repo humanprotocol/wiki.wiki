@@ -16,8 +16,7 @@ Don't forget to sing our [hymn](https://youtu.be/azAEHCQgcUI?t=20) before access
 ### 2. Chains
 #### a. [The Multichain Strategy](https://github.com/humanprotocol/wiki/wiki/The-Multichain-Strategy)
 
-#### b. Types
-* describe using tables (and links to GitHub repositories) all the available chains (Ethereum: Testnet (Rinkeby)/Mainnet/Moonbeam, Other: Algorand/Polkadot/Solana)
+#### b. [Useful chains data](https://github.com/humanprotocol/wiki/wiki/The-Side-and-Main-Chains---useful-links)
 
 #### c. Picks
 * describe how the system's automatic choice of chain benefits the user in terms of cost and quality constraints.
