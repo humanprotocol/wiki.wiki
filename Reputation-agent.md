@@ -1,4 +1,4 @@
-# The Reputation Agent
+# The Reputation agent
 
 ## What is it?
 
