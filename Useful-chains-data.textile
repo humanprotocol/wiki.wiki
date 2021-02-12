@@ -1,10 +1,12 @@
 h1. Useful chains data
 
 | | "Ethereum":https://ethereum.org/en/developers/ | "Moonbeam":https://github.com/PureStake/moonbeam | "Skale":https://github.com/skalenetwork/skale-network | "Solana":https://github.com/solana-labs/solana | "Algorand":https://github.com/algorand | "Polkadot":https://github.com/paritytech/polkadot |
-| No. of dapps |3,785|3||||47|
-| TPS |~15|n/a|2000+|~1200|~1,000|~1,000|
-| Coin price day/week/month/year (USD) |1,778/1,633/1,034/259|n/a|0.31/0.16/0.09/n/a|9.7/6.6/3.2/n/a|1.24/0.83/0.42/0.37|26/20/8/n/a|
-| Type of consensus |Proof-of-Work (POW)|(tbd)|Byzantine Fault Tolerant (BFT)|Proof-of-History (POH)| Pure Proof-of-Stake (PPoS)|GRANDPA and BABE|
+| Year of launch | | | | | | |
+| Key people | | | | | | |
+| High-reach dapps | 3,785 | 3 | | | | 47 |
+| TPS (Transactions per second) | ~15 | n/a | 2000+ | ~1200 | ~1,000 | ~1,000 |
+| Average coin price ($US) for 20** (DD/WW/MM/YY) | 1,778/1,633/1,034/259| n/a | 0.31/0.16/0.09/n/a | 9.7/6.6/3.2/n/a | 1.24/0.83/0.42/0.37 | 26/20/8/n/a |
+| Type of consensus | Proof-of-Work (POW) | (tbd) | Byzantine Fault Tolerant (BFT) | Proof-of-History (POH) | Pure Proof-of-Stake (PPoS) | GRANDPA and BABE |
 
 
 
