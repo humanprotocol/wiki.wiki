@@ -24,14 +24,7 @@ Don't forget to sing our [hymn](https://youtu.be/azAEHCQgcUI?t=20) before access
 
 ### 3. Apps
 
-(describe each of the bellows)
-
-#### a. Wallet Plugins
-- Openlibra
-- Human
-- KYC
-
-#### b. Chainlink Oracles
+#### a. Chainlink Oracles
 - Humanity check
 - Reputation check (individuals & domains)
 - Eth-KVstore credentials
@@ -39,6 +32,6 @@ Don't forget to sing our [hymn](https://youtu.be/azAEHCQgcUI?t=20) before access
     - Email
     - ...
 
-#### [c. Reputation agent](https://github.com/humanprotocol/wiki/wiki/Reputation-agent)
+#### [b. Reputation agent](https://github.com/humanprotocol/wiki/wiki/Reputation-agent)
 
-#### [d. Payment agent](https://github.com/humanprotocol/wiki/wiki/Payment-agent)
+#### [c. Payment agent](https://github.com/humanprotocol/wiki/wiki/Payment-agent)
