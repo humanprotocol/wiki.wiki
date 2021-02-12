@@ -1,13 +1,10 @@
-**Sidechain**
+# Useful chains data
 
 Ethereum          [Ethereum Developer Resources](https://ethereum.org/en/developers/)
 
 Moonbeam          [GitHub Repository](https://github.com/PureStake/moonbeam)
 
 Skale             [GitHub Repository](https://github.com/skalenetwork/skale-network)      
-
-
-**Mainchain**
 
 Solana       [GitHub Repository](https://github.com/solana-labs/solana)  
 
