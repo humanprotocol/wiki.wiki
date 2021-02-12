@@ -1,4 +1,4 @@
-# The Multichain Strategy
+# The multichain strategy
 
 ## Let there rink be
 
