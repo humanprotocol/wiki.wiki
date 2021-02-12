@@ -1,4 +1,4 @@
-# The Payment Agent
+# The Payment agent
 
 ## What is it?
 
