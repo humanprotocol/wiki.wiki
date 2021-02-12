@@ -39,6 +39,6 @@ Don't forget to sing our [hymn](https://youtu.be/azAEHCQgcUI?t=20) before access
     - Email
     - ...
 
-#### [c. Reputation Agent](https://github.com/humanprotocol/wiki/wiki/Reputation-Agent)
+#### [c. Reputation agent](https://github.com/humanprotocol/wiki/wiki/Reputation-Agent)
 
-#### [d. Payment Agent](https://github.com/humanprotocol/wiki/wiki/Payment-Agent)
+#### [d. Payment agent](https://github.com/humanprotocol/wiki/wiki/Payment-Agent)
