@@ -14,7 +14,7 @@ Don't forget to sing our [hymn](https://youtu.be/azAEHCQgcUI?t=20) before access
 #### b. [Choosing the interface](https://github.com/humanprotocol/wiki/wiki/Choosing-the-Interface)
 
 ### 2. Chains
-#### a. [The Multichain Strategy](https://github.com/humanprotocol/wiki/wiki/The-Multichain-Strategy)
+#### a. [The multichain strategy](https://github.com/humanprotocol/wiki/wiki/The-Multichain-Strategy)
 
 #### b. [Useful chains data](https://github.com/humanprotocol/wiki/wiki/The-Side-and-Main-Chains---useful-links)
 
