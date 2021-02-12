@@ -1,11 +1,11 @@
 h1. Useful chains data
 
 | | "Ethereum":https://ethereum.org/en/developers/ | "Moonbeam":https://github.com/PureStake/moonbeam | "Skale":https://github.com/skalenetwork/skale-network | "Solana":https://github.com/solana-labs/solana | "Algorand":https://github.com/algorand | "Polkadot":https://github.com/paritytech/polkadot |
-| Data #1 |||||||
-| Data #2 |||||||
-| Data #3 |||||||
-| Data #4 |||||||
-| Data #5 |||||||
+| No. of dapps |3,785|3||||47|
+| TPS |||2000+|~1200|||
+| Coin price day/week/month/year/ |||||1.24/0.83/0.42/0.37||
+| Type of consensus |Proof-of-Work (POW)|(tbd)|Byzantine Fault Tolerant (BFT)|Proof-of-History (POH)| Pure Proof-of-Stake (PPoS)|GRANDPA and BABE|
+| % of chain coin held by top 1% percent of wallets (coin distribution) |||||||
 | Data #6 |||||||
 | Data #7 |||||||
 
