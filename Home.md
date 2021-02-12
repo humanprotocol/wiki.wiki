@@ -3,7 +3,7 @@
 Don't forget to sing our [hymn](https://youtu.be/azAEHCQgcUI?t=20) before accessing the following material.
 
 ## Index
-1. Jobs
+1. [Jobs](https://github.com/humanprotocol/wiki/wiki#1-jobs)
 2. Chains
 3. Apps
 
