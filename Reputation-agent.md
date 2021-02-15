@@ -2,7 +2,7 @@
 
 ## What is it?
 
-The reputation agent is responsible for launching labeling requests on different blockchains.
+The reputation agent is responsible for launching labeling requests into the human protocol network.
 
 A reputation agent could be a normal Ruby on Rails or Django server that people create traditional accounts with, load a credit card into, and then connect to a chain such as Scale.
 
