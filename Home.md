@@ -18,20 +18,9 @@ Don't forget to sing our [hymn](https://youtu.be/azAEHCQgcUI?t=20) before access
 
 #### b. [Useful chains data](https://github.com/humanprotocol/wiki/wiki/Useful-chains-data)
 
-#### c. Picks
-* describe how the system's automatic choice of chain benefits the user in terms of cost and quality constraints.
-
 
 ### 3. Apps
 
-#### a. Chainlink Oracles
-- Humanity check
-- Reputation check (individuals & domains)
-- Eth-KVstore credentials
-    - PGP key
-    - Email
-    - ...
+#### [a. Reputation agent](https://github.com/humanprotocol/wiki/wiki/Reputation-agent)
 
-#### [b. Reputation agent](https://github.com/humanprotocol/wiki/wiki/Reputation-agent)
-
-#### [c. Payment agent](https://github.com/humanprotocol/wiki/wiki/Payment-agent)
+#### [b. Payment agent](https://github.com/humanprotocol/wiki/wiki/Payment-agent)
