@@ -6,7 +6,7 @@ In its most minimal form, the reputation agent is a blockchain entity that scans
 
 When it acts in this way, the reputation agent does not need to see the answers to the questions, unlike Scale or Google Cloud, which will see both the question and answer. The HUMAN reputation agents were created so that they don’t need to see the answers, which is essential because, if a large corporation wants to use HUMAN for data labelling, they will want to keep their users’ answers safe and private.
 
-**Examples of reputation agent implementations **
+**Examples of reputation agent implementations**
 
 Here are three examples designed to outline the ways a reputation agent could work in practice.
 
