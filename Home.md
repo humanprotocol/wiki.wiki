@@ -9,7 +9,8 @@ Don't forget to sing our [hymn](https://youtu.be/azAEHCQgcUI?t=20) before access
 
 The Overview
 
-![](https://imgur.com/a/tSF0YPX)
+![image](https://user-images.githubusercontent.com/78377483/108264823-e8699f00-715f-11eb-8e6c-dc6a6cc0c7a8.png)
+
 
 ### 1. Chains
 #### a. [The multichain strategy](https://github.com/humanprotocol/wiki/wiki/The-multichain-strategy)
