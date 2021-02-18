@@ -24,7 +24,7 @@ CVAT uses deep learning to facilitate automatic segmentation; for example, a lab
 
 This allows for higher labelling speed on more complex jobs. 
 
-Read more about our relationship with CVAT at our Medium, [here](https://medium.com/human-protocol/cvat-and-seamless-integration-faba09d6cd19)here.
+Read more about our relationship with CVAT at our Medium, [here](https://medium.com/human-protocol/cvat-and-seamless-integration-faba09d6cd19).
 
 ## Inception
 
