@@ -35,3 +35,5 @@ The reputation agent must ensure that data loaded onto the blockchain is safe fo
 
 Each application will develop its own staking regulations so that different penalties for the violation of terms will be enforced. For example, with Intuition Machine’s hCaptcha, all staked tokens will be auctioned and assigned to the injured party.
 If the reputation agent does not meet the standards, their stake of HMT will be lost.
+
+![HUMAN Wiki Diagam update](https://user-images.githubusercontent.com/78377483/108391911-14415f00-720a-11eb-8ac4-9c60ba46538e.png)
