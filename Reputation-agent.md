@@ -18,7 +18,7 @@ For the sake of understanding, let’s suppose the reputation agent has its own 
 
 2) Using an app
 
-![HUMAN Wiki Diagam update](https://user-images.githubusercontent.com/78377483/108391911-14415f00-720a-11eb-8ac4-9c60ba46538e.png)
+![Rep agent graphic](https://user-images.githubusercontent.com/78377483/108402492-82d7ea00-7215-11eb-8884-33b9d889863c.png)
 
 Instead of the reputation agent doing the work himself as in the above example, he sends it to an app such as hCaptcha. hCaptcha trusts this reputation agent because he has staked a sum of HMT Tokens in a smart contract, which hCaptcha can hit if he ever abuses the application. hCaptcha can also assess trust based on the past working relationship with the agent.  As can be seen in the diagram above, the reputation agent can distribute the job across multiple applications, on multiple chains. 
 
