@@ -1,5 +1,8 @@
 # The Payment agent
 
+![Payment Agent graphic](https://user-images.githubusercontent.com/78377483/108404576-f0851580-7217-11eb-86a9-c6713d49bde1.png)
+
+
 ## What is it?
 
 The payment agent is the entity that distributes credit across multiple chains. The payment agent has been designed to pay workers even if the original job has been decomposed and dispersed across multiple chains. Applications of the Protocol, such as CVAT, may use Solana for one part of their work, and Polkadot for another; we hope to build a payment agent for each chain.
