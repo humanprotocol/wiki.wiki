@@ -22,5 +22,3 @@ When we start to move transaction bulk to mainchains, it is a different story. I
 
 When porting bulk transactions to mainnets, quite an interesting user story might develop. Reservation of HMT on every supported chain needs to become instant, so as to improve the funding interaction. However, payouts will not be issued over PayPal, but the payment agent will serve as an FTX derivatives exchange, allowing users to move job load from ETH to the chain of their choice.
 
-![HUMAN Wiki Diagam update](https://user-images.githubusercontent.com/78377483/108391911-14415f00-720a-11eb-8ac4-9c60ba46538e.png)
-
