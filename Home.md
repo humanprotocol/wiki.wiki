@@ -10,11 +10,11 @@ The Overview
 The graphic above demonstrates the relationships between each entity in the HUMAN Protocol. At the heart of our network are the reputation and payment agents. Together, these two agents facilitate our multichain functionality by distributing tasks and credit across any plugged-in chain. 
 
 ## Index
-1. [Chains](https://github.com/humanprotocol/wiki/wiki#2-chains)
+1. [Intro](https://github.com/humanprotocol/wiki/wiki#2-chains)
 2. [Agents](https://github.com/humanprotocol/wiki/wiki#3-apps)
 3. [Jobs](https://github.com/humanprotocol/wiki/wiki#1-jobs)
 
-### 1. Chains
+### 1. Intro
 #### a. [The multichain strategy](https://github.com/humanprotocol/wiki/wiki/The-multichain-strategy)
 
 #### b. [Useful chains data](https://github.com/humanprotocol/wiki/wiki/Useful-chains-data)
