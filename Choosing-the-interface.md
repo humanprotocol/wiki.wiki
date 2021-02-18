@@ -16,13 +16,15 @@ A user can feed an entire page to hCaptcha, which will break it down into its fr
 
 ## CVAT
 
-**CVAT** offers a more sophisticated labelling toolkit.
+**CVAT** offers a more sophisticated labelling toolkit. 
 
 Not only can labellers use bounding boxes, or free hand, to outline a specified value in an image, the work can be semi-automated.
 
 CVAT uses deep learning to facilitate automatic segmentation; for example, a labeller could click five rough points around the outline of a human, and the deep learning technology will draw the rest of the outline.
 
 This allows for higher labelling speed on more complex jobs. 
+
+Read more about our relationship with CVAT at our Medium, [here](https://medium.com/human-protocol/cvat-and-seamless-integration-faba09d6cd19)here.
 
 ## Inception
 
