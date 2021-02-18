@@ -1,6 +1,6 @@
 # The Payment agent
 
-https://user-images.githubusercontent.com/78377483/108264823-e8699f00-715f-11eb-8e6c-dc6a6cc0c7a8.png
+
 
 ## What is it?
 
