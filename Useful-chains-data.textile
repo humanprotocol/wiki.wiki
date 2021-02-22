@@ -2,11 +2,11 @@ h1. Useful chains data
 
 | | "Ethereum":https://ethereum.org/en/developers/ | "Moonbeam":https://github.com/PureStake/moonbeam | "Skale":https://github.com/skalenetwork/skale-network | "Solana":https://github.com/solana-labs/solana | "Algorand":https://github.com/algorand | "Polkadot":https://github.com/paritytech/polkadot |
 | Year of launch |2015 | 2020 | 2020 |2020 |2019 |2020 |
-| Key people |Vitalik Buterin,J oseph Lubin | | Jack O'Holleran,  Stan Kladko |Greg Fitzgerald |Silvio Micali, Steve Kokinos, W. Sean Ford |Gavin Wood, Robert Habermeier, Peter Czaban |
+| Key people |Vitalik Buterin, Joseph Lubin | | Jack O'Holleran,  Stan Kladko |Greg Fitzgerald |Silvio Micali, Steve Kokinos, W. Sean Ford |Gavin Wood, Robert Habermeier, Peter Czaban |
 | High-reach dapps | 3,785 | 3 | | | | 47 |
 | TPS (Transactions per second) | ~15 | n/a | 2000+ | ~1200 | ~1,000 | ~1,000 |
 | Coin price ($US) from 02/12/2021 to /WW/MM/YY) | 1,778/1,633/1,034/259| n/a | 0.31/0.16/0.09/n/a | 9.7/6.6/3.2/n/a | 1.24/0.83/0.42/0.37 | 26/20/8/n/a |
-| Type of consensus | Proof-of-Work (POW) | (tbd) | Byzantine Fault Tolerant (BFT) | Proof-of-History (POH) | Pure Proof-of-Stake (PPoS) | GRANDPA and BABE |
+| Type of consensus | Proof-of-Work (POW) | (TBD) | Byzantine Fault Tolerant (BFT) | Proof-of-History (POH) | Pure Proof-of-Stake (PPoS) | GRANDPA and BABE |
 
 
 
