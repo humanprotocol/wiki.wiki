@@ -1,12 +1,12 @@
 The reputation agent is responsible for launching labeling requests into the HUMAN protocol network. Before it launches a job to the blockchain, the reputation agent must testify to the safety of the data. This includes ensuring the data is properly formatted and suitable for the requirements of that chain. When it accepts and validates a job, the reputation agent can send the work out to any application running on any chain. The reputation agent, thus, is an essential part of our multichain vision. 
 
-Guidelines for Image Data for reputation Agent.
+**Guidelines for Image Data for reputation Agent:**
 
-1- Images must be served once (No Duplicates)
-2- Data must be safe for labeling
-2- Gore must not be allowed
-3-Nudity/ Porn must not be allowed
-4-Data must be properly formatted (Cropping & Orientation for example)
+* Images must be served once (No Duplicates)
+* Data must be safe for labeling
+* Gore must not be allowed
+* Nudity/ Porn must not be allowed (Until the publisher's network is adult related)
+* Data must be properly formatted (Cropping & Orientation for example)
 
 
 **How does it operate?**
