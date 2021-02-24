@@ -13,7 +13,7 @@ The reputation agent is responsible for launching labeling requests into the HUM
 
 In its most minimal form, the reputation agent is a blockchain entity that scans requests for jobs that have been launched onto the blockchain. The requester of work does not need to be a machine learning specialist or to have their own reputation agent. The reputation agents act as independent blockchain entities, which scan the blockchain for requests that have no agent assigned to them already. A reputation agent will then act on behalf of the requester in preparing the job to be launched to various applications, including formatting the content, and an assessment of appropriateness and safety. In order to undertake this work, the reputation agent must stake HMT with the network.
 
-When it acts in this way, the reputation agent does not need to see the answers to the questions, unlike Scale or Google Cloud, which will see both the question and answer. The HUMAN reputation agents were created so that they don’t need to see the answers, which is essential because, if a large corporation wants to use HUMAN for data labeling, they will want to keep their users’ answers safe and private.
+When it acts in this way, the reputation agent does not need to see the answers to the questions, unlike Skale or Google Cloud, which will see both the question and answer. The HUMAN reputation agents were created so that they don’t need to see the answers, which is essential because, if a large corporation wants to use HUMAN for data labeling, they will want to keep their users’ answers safe and private.
 
 **Examples of reputation agent implementations**
 
@@ -34,9 +34,9 @@ Instead of the reputation agent doing the work himself as in the above example, 
 
 3) Off-chain
 
-Instead of users launching jobs over the blockchain, any developer can use a popular web programming tool like Django or Ruby on Rails to create their own reputation agent. Instead of operating directly with hCaptcha, the developer could accept work via the APIs they were already using, like Scale, take a fee, and then pass on the work to another reputation agent, such as the one in example two, who will then distribute the work across the applications. 
+Instead of users launching jobs over the blockchain, any developer can use a popular web programming tool like Django or Ruby on Rails to create their own reputation agent. Instead of operating directly with hCaptcha, the developer could accept work via the APIs they were already using, like Skale, take a fee, and then pass on the work to another reputation agent, such as the one in example two, who will then distribute the work across the applications. 
 
-The reputation agent must itself stake for the privilege of interacting with the network, but its users do not stake because they are behind the Scale API. In this example, the developer will have users ‘logged in’ to their accounts with Scale and, if there is a credit card attached to the account, this can be 'pinged' in case of network abuse. 
+The reputation agent must itself stake for the privilege of interacting with the network, but its users do not stake because they are behind the Skale API. In this example, the developer will have users ‘logged in’ to their accounts with Skale and, if there is a credit card attached to the account, this can be 'pinged' in case of network abuse. 
 
 To further explore this example, let us think of HUMAN as a supplementary infrastructure for this developer. The developer may run his own data-labeling with off-the-shelf ML tools to automatically complete jobs, and then launch a HUMAN Protocol bounty for any work he cannot fulfill. He could then run the very same ML tools on top of the answers sent by the HUMAN Protocol in order to improve his own algorithms.
 
