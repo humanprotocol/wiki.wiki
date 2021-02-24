@@ -47,4 +47,8 @@ The reputation agent must ensure that data loaded onto the blockchain is safe fo
 Each application will develop its own staking regulations so that different penalties for the violation of terms will be enforced. For example, with Intuition Machine’s hCaptcha, all staked tokens will be auctioned and assigned to the injured party.
 If the reputation agent does not meet the standards, their stake of HMT will be lost.
 
+**Penalties for Reputation Agent**:
+
+If the reputation agent sends data that are against the guidelines of Hcapcha to the blockchains/ publishers the reputation agent will be subjected to a penalty. The stake of HMT for reputation agents will be lost. The injured party shall receive the lost stake of HMT from the reputation agent as compensation. 
+
 
