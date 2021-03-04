@@ -1,4 +1,4 @@
-**Payment Agent:**
+# Payment Agent
 
 The main purpose of the payment agent is to circulate the credit in and out of blockchain/ publisher sites. Blockchains interested in using hCapcha to stop bots in their ecosystems will be subjected to stake their coins with HMT and HMT will use the staked coins as a pair with HMT and launch it to different exchanges such as FTX (this will help HMT to list in exchanges without paying ETH). In exchange for staking HMT will use technical manpower to develop the hCapcha in the blockchain.
 
