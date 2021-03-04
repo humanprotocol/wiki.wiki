@@ -1,4 +1,4 @@
-**Why did we change?**
+## Why did we change?
  
 A library was sufficient in the earlier phases of HUMAN development. Now that we are expanding the HUMAN Protocol to support new apps and sidechains, we needed an interoperable, scalable, and seamless way to access the Protocol. 
  
@@ -11,7 +11,7 @@ This is an essential part of making the HUMAN network multichain compatible. We 
 There can be different classes of the server, too. While one server could be designed to interact with information specific to that chain, there could be another that changes the version of the library across all chains. This saves on downtime. All we have to do is point a component of a blockchain to a new server, as opposed to flipping out libraries, and rebuilding and re-deploying programmes.
  
  
-**How we did it**
+## How we did it
  
 We leveraged the data of our core services and libraries to design a generalist Swagger specification. Using Swagger’s Codegen to provide the scaffolding, we then built out the Rest Interface with new features, including:
  
