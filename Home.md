@@ -4,8 +4,7 @@ Don't forget to sing our [hymn](https://youtu.be/azAEHCQgcUI?t=20) before access
 
 ## Index
 1. [Intro](https://github.com/humanprotocol/wiki/wiki#2-chains)
-2. [Agents](https://github.com/humanprotocol/wiki/wiki#3-apps)
-3. [Jobs](https://github.com/humanprotocol/wiki/wiki#1-jobs)
+2. [Jobs](https://github.com/humanprotocol/wiki/wiki#1-jobs)
 
 ### 1. Intro
 
