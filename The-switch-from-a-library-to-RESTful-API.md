@@ -1,3 +1,5 @@
+# The switch from a library to RESTful API
+
 A library was sufficient in the earlier phases of HUMAN development, but in expanding the HUMAN Protocol to support new apps and chains, we needed an interoperable, scalable, and seamless way to access the protocol.
 
 **What have we changed?**
