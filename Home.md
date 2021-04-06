@@ -5,6 +5,7 @@ Don't forget to sing our [hymn](https://youtu.be/azAEHCQgcUI?t=20) before access
 ## Index
 1. [Intro](https://github.com/humanprotocol/wiki/wiki#1-intro)
 2. [Jobs](https://github.com/humanprotocol/wiki/wiki#2-jobs-wip)
+3. [Overview](https://github.com/humanprotocol/wiki/wiki#overview)
 
 ### 1. Intro
 
