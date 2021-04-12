@@ -1,10 +1,10 @@
-The Mainchain Bakeoff
+**The Mainchain Bakeoff**
 
 As we touched upon in our article [Making Do With Blockchain](https://medium.com/human-protocol/making-do-with-blockchain-how-we-batch-transactions-19da5626bc77), the HUMAN Protocol Foundation has had to limit the full capacity of the Protocol because of the high costs, limited availability and low speed of the Ethereum testnet. The Foundation has limited the blockchain usage to a small percentage of total work available through the HUMAN Network; even the work the Foundation has put through the blockchain has been a diluted version, with fewer updates and blockchain interactions than the system would ideally deliver.
 
 As of the 8th April 2021, the Etherscan for internal HMT contract payments shows:
 
-10k transactions to at least 100k addresses for the past 48 hours.
+* 10k transactions to at least 100k addresses for the past 48 hours.
 
 An average of at least one transaction to ten wallets. 
 
